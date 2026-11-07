@@ -172,8 +172,9 @@ export default function PopulationMap({ data, geoData, title, periodo, geoError 
           scrollWheelZoom={true}
         >
           <TileLayer
-            url="https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png"
-            attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+            url="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}"
+            attribution='Esri, HERE, Garmin, &copy; OpenStreetMap contributors'
+            maxNativeZoom={16}
           />
           <MapController bounds={defaultBounds} />
 
