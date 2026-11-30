@@ -2,7 +2,7 @@
 
 Dashboard demográfico interativo do estado do Paraná com dados dos Censos Demográficos do IBGE de 1991, 2000, 2010 e 2022. Permite analisar a evolução populacional, urbanização, pirâmide etária e dinâmica municipal ao longo de três décadas.
 
-**🔗 [Acessar](https://avnergomes.github.io/censo-parana/)**
+**🔗 [Acessar](https://datageoparana.github.io/censo-parana/)**
 
 Parte do ecossistema **[Datageo Paraná](https://datageoparana.github.io)**.
 
@@ -116,7 +116,7 @@ censo-parana/
 
 ```bash
 # Clonar o repositório
-git clone https://github.com/avnergomes/censo-parana.git
+git clone https://github.com/datageoparana/censo-parana.git
 cd censo-parana/dashboard
 
 # Instalar dependências
